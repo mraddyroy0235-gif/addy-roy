@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mayaa Scrunchies</title>
+  <meta name="description" content="Mayaa scrunchies and customised gift hampers.">
+  <link rel="icon" href="assets/favicon.svg">
+  <style>
+    :root{--berry:#7c1d3b;--rose:#a52e50;--pink:#f8dfe5;--pale:#fff7f5;--ink:#3b1724;--muted:#876875;--line:#efccd6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pale);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}button,a{font:inherit}.topbar{background:#f4c6d2;text-align:center;padding:9px;font-size:12px;color:#6c233d}
+    .nav{position:sticky;top:0;z-index:20;background:#fffaf7ee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px clamp(16px,5vw,72px)}
+    .brand{font:italic 31px Georgia,serif;color:var(--berry)}.brand small{display:block;font:9px sans-serif;letter-spacing:4px;text-align:center;margin-top:-5px}
+    .navlinks{display:flex;gap:26px;font-size:13px}.navlinks a:hover{color:var(--rose)}.nav-actions{display:flex;gap:10px}
+    .btn{border:0;border-radius:999px;background:var(--rose);color:#fff;padding:12px 20px;cursor:pointer;font-weight:700;box-shadow:0 5px 14px #9d31502b}.btn:hover{background:var(--berry);transform:translateY(-1px)}
+    .btn.light{background:#fff;color:var(--berry);border:1px solid var(--line);box-shadow:none}.btn.small{padding:9px 14px;font-size:12px}.iconbtn{border:1px solid var(--line);background:#fff;color:var(--berry);border-radius:50px;padding:9px 13px;cursor:pointer}
+    .hero{max-width:1320px;margin:18px auto 0;padding:clamp(26px,5vw,64px);border-radius:24px;display:grid;grid-template-columns:1fr 1.15fr;gap:30px;align-items:center;background:linear-gradient(110deg,#f9dfe4,#fff4ef 55%,#f4d5dc);overflow:hidden}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;color:var(--berry);font-weight:750}.hero h1{font:clamp(44px,6vw,70px)/.98 Georgia,serif;margin:16px 0;color:#4b1c2d}.hero p{color:#714b58;max-width:390px;line-height:1.7}.hero-art{min-height:290px;border-radius:22px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:10px}.hero-art img{width:100%;height:100%;min-height:290px;object-fit:cover}
+    .section{max-width:1320px;margin:56px auto;padding:0 clamp(16px,3vw,28px)}.section-head{text-align:center;margin-bottom:24px}.section-head h2{font:36px Georgia,serif;margin:0 0 8px;color:#4b1c2d}.section-head p{margin:0;color:var(--muted);font-size:14px}
+    .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.trust div{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px;text-align:center;color:#6b3a4a;font-size:13px}.trust b{display:block;color:var(--berry);margin-bottom:4px}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #6c24300b;display:flex;flex-direction:column}.card-media{height:205px;background:linear-gradient(135deg,#fae4e7,#f8eee8);display:grid;place-items:center;overflow:hidden}.card-media img{width:100%;height:100%;object-fit:cover}.placeholder-art{font-size:64px;filter:drop-shadow(0 8px 8px #8c314422)}
+    .card-body{padding:15px;display:flex;flex-direction:column;gap:8px;flex:1}.card h3{font:20px Georgia,serif;margin:0}.muted{color:var(--muted);font-size:12px;line-height:1.5}.price{color:var(--rose);font-weight:750;font-size:14px}.card-actions{display:flex;gap:8px;margin-top:auto;padding-top:6px}.card-actions button{flex:1}
+    .hamper-feature{background:#fae4e8;border:1px solid var(--line);border-radius:24px;padding:22px;display:grid;grid-template-columns:.8fr 1fr 1fr;gap:16px;align-items:center}.hamper-feature h3{font:34px Georgia,serif;margin:8px 0}.hamper-feature img{width:100%;height:260px;object-fit:cover;border-radius:17px}.feature-note{font-size:14px;line-height:1.7;color:#704d59}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;background:#fff;border-radius:22px;padding:26px;border:1px solid var(--line)}.about-art{background:linear-gradient(135deg,#f7dce3,#f7eee7);border-radius:18px;min-height:220px;display:grid;place-items:center;font-size:90px}.about h2{font:34px Georgia,serif;margin:10px 0}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gallery img{width:100%;height:180px;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
+    .faq{max-width:850px;margin:auto}.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:10px 0}.faq summary{cursor:pointer;font-weight:700;color:var(--berry)}.faq p{font-size:14px;color:var(--muted);line-height:1.6}
+    .footer{background:linear-gradient(120deg,#8d2346,#a83d5d);color:#fff;padding:38px clamp(18px,5vw,72px) 20px;margin-top:60px}.footer-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}.footer p,.footer a{font-size:13px;color:#ffe8ed;line-height:1.8}.footer h3{font:26px Georgia,serif}.copyright{border-top:1px solid #ffffff55;margin-top:25px;padding-top:16px;font-size:11px;color:#ffe8ed;display:flex;justify-content:space-between}
+    .floating{position:fixed;right:18px;bottom:18px;z-index:25;border:0;border-radius:50%;width:56px;height:56px;background:#1fbd69;color:#fff;font-size:25px;box-shadow:0 8px 24px #0003;cursor:pointer}
+    .modal-backdrop{position:fixed;inset:0;background:#210b16a8;z-index:50;display:none;align-items:center;justify-content:center;padding:16px}.modal-backdrop.show{display:flex}.modal{background:#fffaf8;border-radius:22px;max-width:850px;width:100%;max-height:90vh;overflow:auto;padding:22px;position:relative}.close{position:absolute;right:15px;top:12px}.detail{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:20px}.detail img{width:100%;max-height:480px;object-fit:contain;background:#f8e8e9;border-radius:16px}.detail h2{font:32px Georgia,serif;margin:10px 0}.detail ul{padding-left:18px;color:#765260;font-size:14px;line-height:1.9}
+    .qty{display:flex;align-items:center;gap:14px;margin:15px 0}.qty button{border:1px solid var(--line);background:#fff;border-radius:50%;width:34px;height:34px;cursor:pointer}.cart-panel{position:fixed;right:0;top:0;height:100%;width:min(420px,100%);background:#fffaf8;z-index:60;box-shadow:-12px 0 40px #0002;transform:translateX(110%);transition:.25s;padding:24px;overflow:auto}.cart-panel.open{transform:translateX(0)}.cart-row{display:grid;grid-template-columns:1fr auto;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}.notice{background:#fff1d9;border:1px solid #f1d6a4;color:#74541e;border-radius:12px;padding:12px;font-size:12px;line-height:1.5;margin-top:12px}.empty{text-align:center;color:var(--muted);padding:40px 10px}
+    @media(max-width:850px){.navlinks{display:none}.hero{grid-template-columns:1fr;margin:10px 12px}.hero-art{min-height:200px}.hero-art img{min-height:200px}.grid{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:repeat(2,1fr)}.hamper-feature{grid-template-columns:1fr 1fr}.hamper-feature>div:first-child{grid-column:1/-1}.hamper-feature img{height:190px}.about{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.footer-inner{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.brand{font-size:25px}.hero h1{font-size:44px}.section{margin:42px auto}.section-head h2{font-size:30px}.grid{gap:10px}.card-media{height:145px}.card-body{padding:11px}.card h3{font-size:17px}.hamper-feature{grid-template-columns:1fr}.hamper-feature>div:first-child{grid-column:auto}.hamper-feature img{height:220px}.detail{grid-template-columns:1fr}.detail img{max-height:300px}.footer-inner{grid-template-columns:1fr}.copyright{display:block;line-height:2}.nav{padding:12px 15px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Free shipping on orders above ₹999 · 10% OFF on your first order</div>
+  <nav class="nav">
+    <a class="brand" href="#home">Mayaa<small>SCRUNCHIES</small></a>
+    <div class="navlinks"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#hampers">Gift Hampers</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <button class="iconbtn" onclick="openCart()">Bag <span id="bagCount">0</span></button>
+  </nav>
+  <header class="hero" id="home">
+    <div><div class="eyebrow">Scrunchies · Hair accessories · Gift hampers</div><h1>Tie Your Hair<br>with Style ♡</h1><p>Trendy, soft and affordable.</p><a class="btn" href="#shop">Shop Now →</a></div>
+    <div class="hero-art"><img src="assets/pink-hamper.svg" alt="Mayaa scrunchies and gift hamper"><img src="assets/aqua-box.svg" alt="Mayaa customised gift hamper"></div>
+  </header>
+  <section class="section" id="shop"><div class="section-head"><h2>Our Collection</h2></div><div class="grid" id="productGrid"></div></section>
+  <section class="section" id="hampers"><div class="section-head"><h2>Customised Gift Hampers</h2></div><div class="grid" id="hamperGrid"></div></section>
+  <section class="section" id="about"><div class="about"><div class="about-art">🎀 ♡</div><div><div class="eyebrow">About Mayaa</div><h2>A Little Accessory, A Big Confidence.</h2><p class="feature-note">Mayaa offers soft, pretty and affordable accessories for everyday styling and thoughtful gifting.</p></div></div></section>
+  <footer class="footer" id="contact"><div class="footer-inner"><div><h3>Mayaa ♡</h3><p>Scrunchies and customised gift hampers.</p></div><div><b>Quick Links</b><p><a href="#shop">Shop</a><br><a href="#hampers">Gift Hampers</a><br><a href="#about">About</a></p></div><div><b>Contact Us</b><p>WhatsApp: +91 73628 49587</p></div></div><div class="copyright"><span>© 2026 Mayaa Scrunchies</span><span>Made with ♡</span></div></footer>
+  <button class="floating" onclick="whatsappEnquiry()" aria-label="WhatsApp enquiry">◉</button>
+  <div class="modal-backdrop" id="productModal" onclick="if(event.target===this)closeModal()"><div class="modal"><button class="iconbtn close" onclick="closeModal()">✕</button><div class="detail" id="detailContent"></div></div></div>
+  <aside class="cart-panel" id="cartPanel"><button class="iconbtn" onclick="closeCart()">← Continue shopping</button><h2 style="font:30px Georgia,serif">Your Bag ♡</h2><div id="cartItems"></div><button class="btn" style="width:100%;margin-top:16px" onclick="whatsappEnquiry()">Order on WhatsApp</button></aside>
+  <script>
+    const products=[
+      {id:"floral-dream",name:"Floral Dream Scrunchie",category:"Scrunchies",image:"assets/floral-dream.svg",price:248},
+      {id:"satin-luxe",name:"Satin Luxe Scrunchie",category:"Scrunchies",image:"assets/satin-luxe.svg",price:249},
+      {id:"velvet-luxe",name:"Velvet Luxe Scrunchie",category:"Scrunchies",image:"assets/velvet-luxe.svg",price:290},
+      {id:"checkered-cutie",name:"Checkered Cutie Scrunchie",category:"Scrunchies",image:"assets/checkered-cutie.svg",price:240},
+      {id:"bow-tie",name:"Bow Tie Scrunchie",category:"Scrunchies",image:"assets/bow-tie.svg",price:249}
+    ];
+    const hampers=[
+      {id:"pink-hamper",name:"Pink Customised Hamper",category:"Gift Hamper",image:"assets/pink-hamper.svg",price:399},
+      {id:"aqua-hamper",name:"Aqua Customised Hamper",category:"Gift Hamper",image:"assets/aqua-box.svg",price:399}
+    ];
+    const allProducts=[...products,...hampers];
+    let cart=[];
+    function productArt(p){return`<img src="${p.image}" alt="${p.name}">`}
+    function card(p){return`<article class="card"><div class="card-media">${productArt(p)}</div><div class="card-body"><div class="eyebrow">${p.category}</div><h3>${p.name}</h3><div class="price">₹${p.price}</div><div class="card-actions"><button class="btn small" onclick="openProduct('${p.id}')">View details</button><button class="btn light small" onclick="addToCart('${p.id}')">Add to Cart</button></div></div></article>`}
+    function renderProducts(){document.getElementById("productGrid").innerHTML=products.map(card).join("");document.getElementById("hamperGrid").innerHTML=hampers.map(card).join("")}
+    function openProduct(id){const p=allProducts.find(x=>x.id===id);if(!p)return;document.getElementById("detailContent").innerHTML=`<div><img src="${p.image}" alt="${p.name}"></div><div><div class="eyebrow">${p.category}</div><h2>${p.name}</h2><div class="price">₹${p.price}</div><div class="qty"><button onclick="changeDetailQty(-1)">−</button><strong id="detailQty">1</strong><button onclick="changeDetailQty(1)">+</button></div><button class="btn" onclick="addToCart('${p.id}',Number(document.getElementById('detailQty').textContent));closeModal()">Add to Cart</button> <button class="btn light" onclick="whatsappProduct('${p.id}')">WhatsApp</button></div>`;document.getElementById("productModal").classList.add("show")}
+    function changeDetailQty(n){const e=document.getElementById("detailQty");e.textContent=Math.max(1,Math.min(20,Number(e.textContent)+n))}
+    function closeModal(){document.getElementById("productModal").classList.remove("show")}
+    function addToCart(id,qty=1){const p=products.find(x=>x.id===id);if(!p)return;const row=cart.find(x=>x.id===id);row?row.qty+=qty:cart.push({id,qty});updateCart();openCart()}
+    function updateCart(){document.getElementById("bagCount").textContent=cart.reduce((sum,x)=>sum+x.qty,0);renderCart()}
+    function renderCart(){const el=document.getElementById("cartItems");if(!cart.length){el.innerHTML='<div class="empty">Your bag is waiting for something lovely ♡</div>';return}el.innerHTML=cart.map(x=>{const p=allProducts.find(y=>y.id===x.id);return`<div class="cart-row"><div><b>${p.name}</b><div class="muted">₹${p.price} · Qty ${x.qty}</div></div><div><button class="iconbtn" onclick="cartQty('${x.id}',-1)">−</button> <button class="iconbtn" onclick="cartQty('${x.id}',1)">+</button> <button class="iconbtn" onclick="removeItem('${x.id}')">×</button></div></div>`}).join("")}
+    function cartQty(id,n){const x=cart.find(y=>y.id===id);if(x){x.qty+=n;if(x.qty<1)cart=cart.filter(y=>y.id!==id)}updateCart()}
+    function removeItem(id){cart=cart.filter(x=>x.id!==id);updateCart()}
+    function openCart(){document.getElementById("cartPanel").classList.add("open");renderCart()}function closeCart(){document.getElementById("cartPanel").classList.remove("open")}
+    function whatsappProduct(id){const p=allProducts.find(x=>x.id===id);window.open(`https://wa.me/917362849587?text=${encodeURIComponent(`Hello Mayaa! I would like to order ${p.name} for ₹${p.price}.`)}`,"_blank")}
+    function whatsappEnquiry(){if(!cart.length){alert("Add a product to your bag first.");return}const lines=cart.map(x=>{const p=allProducts.find(y=>y.id===x.id);return`${p.name} x ${x.qty} - ₹${p.price*x.qty}`});const total=cart.reduce((sum,x)=>{const p=allProducts.find(y=>y.id===x.id);return sum+p.price*x.qty},0);const text=`Hello Mayaa! I would like to order:\n${lines.join("\n")}\nTotal: ₹${total}`;window.open(`https://wa.me/917362849587?text=${encodeURIComponent(text)}`,"_blank")}
+    renderProducts();
+  </script>
+</body>
+</html>
